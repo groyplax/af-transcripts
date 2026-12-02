@@ -5,8 +5,15 @@
     <link>https://groyplax.github.io/af-transcripts/</link>
     <description>Searchable transcripts of America First, hosted by Nick Fuentes: every episode, line by line, with timestamps linked to the video.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 -0500</lastBuildDate>
     <atom:link href="https://groyplax.github.io/af-transcripts/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ep. 1786: SCHUMER REELECTED??? Democrats Select Schumer As Senate Leader</title>
+      <link>https://groyplax.github.io/af-transcripts/ep/1786/</link>
+      <guid isPermaLink="true">https://groyplax.github.io/af-transcripts/ep/1786/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 -0500</pubDate>
+      <description>Nick argues Schumer's re-election as Senate leader splits the Democrats along the same fault line as the right, opening a narrow 2028 path for a big-tent America First nominee, and says Netanyahu's likely fall leaves Israel weaker after an Iran war that backfired.</description>
+    </item>
     <item>
       <title>Ep. 1785: AI BREAKS ENCRYPTION??? Anthropic Develops INTERNET DESTROYING Capability</title>
       <link>https://groyplax.github.io/af-transcripts/ep/1785/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="true">https://groyplax.github.io/af-transcripts/ep/1758/</guid>
       <pubDate>Mon, 05 Oct 2026 00:00:00 -0400</pubDate>
       <description>Nick covers Vivek Ramaswamy dropping a baby on stage and Dinesh D'Souza posting the child's name, arguing Indians do not assimilate, then argues the Iran war is a stalemate of economic attrition as Gulf oil exports recover.</description>
-    </item>
-    <item>
-      <title>Brandon Straka Interviews Nick Fuentes</title>
-      <link>https://groyplax.github.io/af-transcripts/ep/interview-brandon-straka-2026-10-05/</link>
-      <guid isPermaLink="true">https://groyplax.github.io/af-transcripts/ep/interview-brandon-straka-2026-10-05/</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 -0400</pubDate>
-      <description>In an interview with Brandon Straka, Nick recounts his break with the conservative establishment, accepts the official account of Charlie Kirk's killing, criticizes Candace Owens, predicts a midterm rout and says who is welcome in his movement.</description>
     </item>
   </channel>
 </rss>
